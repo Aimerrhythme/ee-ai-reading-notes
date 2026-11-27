@@ -8,3 +8,4 @@
 | 2026-11-06 | `fault-diagnosis-cnn` | 卷积网络怎么认输电线路故障 | [notes/2026/2026-W45-fault-diagnosis-cnn.md](notes/2026/2026-W45-fault-diagnosis-cnn.md) |
 | 2026-11-13 | `pinn-power-system` | 把摆动方程写进损失函数：PINN 在电力系统 | [notes/2026/2026-W46-pinn-power-system.md](notes/2026/2026-W46-pinn-power-system.md) |
 | 2026-11-20 | `rl-microgrid-dispatch` | 给调度智能体装上"安全护栏"：强化学习做微电网调度 | [notes/2026/2026-W47-rl-microgrid-dispatch.md](notes/2026/2026-W47-rl-microgrid-dispatch.md) |
+| 2026-11-27 | `motor-fault-vibration` | 听电机"抖"出了什么病：振动信号故障识别 | [notes/2026/2026-W48-motor-fault-vibration.md](notes/2026/2026-W48-motor-fault-vibration.md) |
