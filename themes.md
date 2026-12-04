@@ -10,7 +10,7 @@
 | 4 | `pinn-power-system` | 物理信息神经网络（PINN）在电力系统 | done | 2026-W46 |
 | 5 | `rl-microgrid-dispatch` | 强化学习做微电网调度 | done | 2026-W47 |
 | 6 | `motor-fault-vibration` | 电机振动信号故障识别 | done | 2026-W48 |
-| 7 | `battery-soh-ml` | 电池健康状态（SOH）估计 | todo | |
+| 7 | `battery-soh-ml` | 电池健康状态（SOH）估计 | done | 2026-W49 |
 | 8 | `digital-twin-substation` | 变电站数字孪生 | todo | |
 | 9 | `llm-for-power-docs` | 大模型读规程 / 标准 | todo | |
 | 10 | `edge-ai-inverter` | 逆变器端侧 AI | todo | |
