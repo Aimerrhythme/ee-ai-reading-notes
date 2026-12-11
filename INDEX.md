@@ -10,3 +10,4 @@
 | 2026-11-20 | `rl-microgrid-dispatch` | 给调度智能体装上"安全护栏"：强化学习做微电网调度 | [notes/2026/2026-W47-rl-microgrid-dispatch.md](notes/2026/2026-W47-rl-microgrid-dispatch.md) |
 | 2026-11-27 | `motor-fault-vibration` | 听电机"抖"出了什么病：振动信号故障识别 | [notes/2026/2026-W48-motor-fault-vibration.md](notes/2026/2026-W48-motor-fault-vibration.md) |
 | 2026-12-04 | `battery-soh-ml` | 电池还剩几成"元气"：机器学习估计 SOH | [notes/2026/2026-W49-battery-soh-ml.md](notes/2026/2026-W49-battery-soh-ml.md) |
+| 2026-12-11 | `digital-twin-substation` | 给变电站配一个"数字分身"：变电站数字孪生 | [notes/2026/2026-W50-digital-twin-substation.md](notes/2026/2026-W50-digital-twin-substation.md) |
