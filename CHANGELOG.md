@@ -2,6 +2,9 @@
 
 格式：`YYYY-MM-DD` · 新增/修改 · slug · 简述
 
+## 2026-12-18
+- 新增 · `llm-for-power-docs` · 2026-W51 阅读周记：大模型读电力规程/标准（GridCodex 多阶段改写+RAPTOR 检索并网导则、Grid Agents 法规本体引用出处+求解器校验、CONDUCTOR 嵌入 IEC CIM/CGMES 语义层）。主题队列第 9 条标为 done。
+
 ## 2026-12-11
 - 新增 · `digital-twin-substation` · 2026-W50 阅读周记：变电站数字孪生（高压变电站预测性维护综述区分数字模型/影子/孪生、Badra 油田 SS1 变电站五层数字孪生+AI 架构现场验证、欧盟 GRID-PRO 厂商无关数字孪生平台）。主题队列第 8 条标为 done。
 
