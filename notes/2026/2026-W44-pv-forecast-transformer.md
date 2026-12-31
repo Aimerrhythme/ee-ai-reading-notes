@@ -17,3 +17,7 @@
 
 ## 我的一点想法
 上课点到这两种接法即可。
+
+## 配套实验
+
+[光伏实验](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/02-solar.ipynb)可用来观察多云时的短时波动。结合[物理基线与机器学习](https://github.com/Aimerrhythme/ee-ai-teaching-briefs/tree/main/works/2026-12-16-pvlib-hybrid-pv-ml)讨论模型的输入、目标与预测时点。

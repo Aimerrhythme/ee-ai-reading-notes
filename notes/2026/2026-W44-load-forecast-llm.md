@@ -17,3 +17,7 @@
 
 ## 我的一点想法
 专升本课堂只需对比「专用网络 vs 预训练时序模型」的数据门槛，不必展开微调细节。
+
+## 配套实验
+
+先运行[单日负荷拟合](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/03-load-fit.ipynb)，再阅读[短期预测案例](https://github.com/Aimerrhythme/ee-ai-teaching-briefs/tree/main/works/2026-12-09-tcn-load-forecast)。让学生指出两项任务中哪些时刻的目标值可以用于训练。

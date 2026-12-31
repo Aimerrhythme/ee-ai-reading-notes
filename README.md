@@ -1,5 +1,11 @@
 # ee-ai-reading-notes · 电气 × AI 阅读周记
 
+## English quick start
+
+[Browse short reading notes](INDEX.md) on electrical engineering and AI. Each note connects primary sources with a classroom question. Pair [PV forecasting](notes/2026/2026-W44-pv-forecast-transformer.md) with [the solar lab](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/02-solar.ipynb), or [load forecasting](notes/2026/2026-W44-load-forecast-llm.md) with [the demand lab](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/03-load-fit.ipynb).
+
+## 中文使用说明
+
 每周一条短笔记：**本周读了什么 + 课堂上怎么一句带过 + 1–3 个链接**。
 
 与 [`ee-ai-teaching-briefs`](https://github.com/Aimerrhythme/ee-ai-teaching-briefs) 的分工：
