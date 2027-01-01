@@ -14,5 +14,5 @@
 | 8 | `digital-twin-substation` | 变电站数字孪生 | done | 2026-W50 |
 | 9 | `llm-for-power-docs` | 大模型读规程 / 标准 | done | 2026-W51 |
 | 10 | `edge-ai-inverter` | 逆变器端侧 AI | done | 2026-W52 |
-| 11 | `gnn-grid-topology` | 图神经网络与电网拓扑 | todo | |
+| 11 | `gnn-grid-topology` | 图神经网络与电网拓扑 | done | 2026-W53 |
 | 12 | `ai-in-ee-education` | AI 进入电气课堂的实践 | todo | |

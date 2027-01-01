@@ -13,3 +13,4 @@
 | 2026-12-11 | `digital-twin-substation` | 给变电站配一个"数字分身"：变电站数字孪生 | [notes/2026/2026-W50-digital-twin-substation.md](notes/2026/2026-W50-digital-twin-substation.md) |
 | 2026-12-18 | `llm-for-power-docs` | 让大模型带着条文查规程：大模型读电力标准 | [notes/2026/2026-W51-llm-for-power-docs.md](notes/2026/2026-W51-llm-for-power-docs.md) |
 | 2026-12-25 | `edge-ai-inverter` | 把 AI 塞进逆变器控制板：逆变器端侧 AI | [notes/2026/2026-W52-edge-ai-inverter.md](notes/2026/2026-W52-edge-ai-inverter.md) |
+| 2027-01-01 | `gnn-grid-topology` | 让网络"认得"电网的连线：图神经网络与电网拓扑 | [notes/2026/2026-W53-gnn-grid-topology.md](notes/2026/2026-W53-gnn-grid-topology.md) |
